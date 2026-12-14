@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV Super Prima — mitra maklon susu bubuk dan minuman bubuk. Konsultasikan kebutuhan produk Anda bersama tim kami.">
+  <meta name="theme-color" content="#102b46">
+  <title>CV Super Prima | Mitra Maklon Susu & Minuman Bubuk</title>
+  <style>
+    :root{--navy:#102b46;--blue:#1769aa;--sky:#eaf4fb;--mint:#dff4ed;--ink:#183247;--muted:#627789;--white:#fff;--gold:#d6a84f}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid #e7eef3}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.4px;color:var(--navy)}
+    .mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,var(--blue),var(--navy));display:grid;place-items:center;color:white;font-weight:900;font-size:19px}
+    .brand small{display:block;font-size:10px;letter-spacing:1.8px;color:var(--muted);font-weight:700}
+    nav{display:flex;gap:25px;font-size:14px;font-weight:650;color:#425b6d}nav a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:12px;background:var(--blue);color:white;font-weight:750;box-shadow:0 8px 22px #1769aa26;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#10578f}.btn.outline{background:white;color:var(--navy);border:1px solid #d6e2ea;box-shadow:none}
+    .hero{background:radial-gradient(circle at 85% 18%,#d9f0eb 0,transparent 27%),linear-gradient(120deg,#f5f9fc,#eaf4fb);padding:78px 0 72px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;padding:7px 12px;background:white;border:1px solid #dce9f0;border-radius:99px;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
+    h1{font-size:clamp(38px,5vw,60px);line-height:1.08;letter-spacing:-2px;color:var(--navy);margin:20px 0}
+    h1 span{color:var(--blue)}.lead{font-size:18px;color:#536c7d;max-width:580px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .hero-art{min-height:360px;border-radius:30px;background:linear-gradient(145deg,#153e60,#1769aa);position:relative;overflow:hidden;padding:28px;box-shadow:0 24px 55px #173e602b}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff35;border-radius:50%}
+    .hero-art:before{width:330px;height:330px;right:-90px;top:-90px}.hero-art:after{width:230px;height:230px;left:-80px;bottom:-110px}
+    .art-label{position:relative;z-index:1;color:#d9eefb;font-size:12px;font-weight:800;letter-spacing:2px}
+    .product-visual{position:absolute;inset:70px 35px 25px;display:flex;align-items:center;justify-content:center;gap:16px}
+    .pack{width:30%;height:210px;border-radius:15px 15px 20px 20px;background:linear-gradient(100deg,#f7fbff,#dce9f1);box-shadow:0 18px 25px #09233e55;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--navy);font-weight:900;font-size:13px;transform:rotate(-5deg)}
+    .pack:nth-child(2){height:245px;transform:rotate(2deg);background:linear-gradient(100deg,#fff,#e7f4ef)}
+    .pack:nth-child(3){transform:rotate(7deg);background:linear-gradient(100deg,#fff9ed,#ead7ad)}
+    .pack:before{content:"";position:absolute;top:0;left:0;right:0;height:13px;background:#a9c5d6;border-radius:15px 15px 0 0}
+    .pack span{display:block;font-size:9px;letter-spacing:1px;color:var(--blue);margin-top:7px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.kicker{color:var(--blue);font-size:12px;font-weight:850;letter-spacing:1.6px;text-transform:uppercase}
+    h2{font-size:clamp(28px,3.5vw,40px);line-height:1.2;color:var(--navy);margin:10px 0 12px;letter-spacing:-.8px}
+    .section-head p,.muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{padding:25px;border:1px solid #e3edf2;border-radius:20px;background:white;box-shadow:0 10px 28px #163a5010}
+    .card-icon{width:48px;height:48px;border-radius:15px;background:var(--sky);display:grid;place-items:center;font-size:23px;margin-bottom:18px}
+    .card h3{color:var(--navy);margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .about{background:#f5f9fb}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-panel{background:linear-gradient(145deg,var(--navy),#1b6598);border-radius:26px;padding:34px;color:white;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+    .about-panel strong{font-size:30px;line-height:1.2}.about-panel p{color:#d5e7f3}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px 18px;border-radius:18px;background:#f5f9fb;border:1px solid #e4edf2}.num{font-weight:900;color:var(--blue);font-size:13px;letter-spacing:1px}.step h3{font-size:16px;color:var(--navy);margin:9px 0 5px}.step p{font-size:13px;color:var(--muted);margin:0}
+    .cta{padding:0 0 76px}.cta-inner{background:linear-gradient(115deg,#102b46,#1769aa);border-radius:26px;padding:42px;color:white;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{color:white;margin:0 0 8px}.cta p{color:#d7e9f5;margin:0}.cta .btn{background:white;color:var(--navy);box-shadow:none;white-space:nowrap}
+    footer{background:#0b2034;color:#d4e2ec;padding:34px 0}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer-brand{font-weight:850;color:white}.footer-note{font-size:12px;color:#9eb4c4}
+    @media(max-width:800px){nav{display:none}.hero{padding:54px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.pack{height:170px}.pack:nth-child(2){height:205px}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.cta-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.cards{grid-template-columns:1fr}.hero-art{min-height:260px;padding:20px}.product-visual{inset:60px 18px 18px;gap:10px}.pack{height:145px;font-size:11px}.pack:nth-child(2){height:175px}.footer-row{align-items:flex-start;flex-direction:column}section{padding:58px 0}}
+  </style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#beranda"><span class="mark">SP</span><span>CV SUPER PRIMA<small>MITRA MAKLON PRODUK</small></span></a>
+  <nav><a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang Kami</a><a href="#proses">Proses Maklon</a><a href="#kontak">Kontak</a></nav>
+  <a class="btn" href="#kontak">Konsultasi</a>
+</div></header>
+<main>
+<section class="hero" id="beranda"><div class="container hero-grid">
+  <div><span class="eyebrow">Mitra produksi terpercaya</span>
+    <h1>Wujudkan Produk Impian Bersama <span>CV Super Prima</span></h1>
+    <p class="lead">Partner maklon susu bubuk dan minuman bubuk untuk membantu Anda mengembangkan produk dengan proses yang terencana dan komunikasi yang jelas.</p>
+    <div class="actions"><a class="btn" href="#kontak">Konsultasi Maklon</a><a class="btn outline" href="#layanan">Lihat Layanan</a></div>
+  </div>
+  <div class="hero-art"><div class="art-label">POWDER PRODUCT MANUFACTURING</div><div class="product-visual">
+    <div class="pack">SUSU SAPI<span>POWDER</span></div><div class="pack">CV SUPER<br>PRIMA<span>PRIVATE LABEL</span></div><div class="pack">SUSU<br>KAMBING<span>POWDER</span></div>
+  </div></div>
+</div></section>
+<section id="layanan"><div class="container"><div class="section-head"><div class="kicker">Layanan kami</div><h2>Solusi Maklon untuk Berbagai Kebutuhan</h2><p>Kembangkan merek dan produk Anda bersama mitra produksi yang siap diajak berdiskusi dari tahap awal.</p></div>
+  <div class="cards">
+    <article class="card"><div class="card-icon">🥛</div><h3>Maklon Susu Bubuk</h3><p>Pengembangan produk susu bubuk dengan pilihan konsep dan kebutuhan kemasan sesuai pembahasan.</p></article>
+    <article class="card"><div class="card-icon">🐐</div><h3>Susu Kambing</h3><p>Konsultasikan ide produk susu kambing bubuk untuk merek bisnis Anda.</p></article>
+    <article class="card"><div class="card-icon">🐄</div><h3>Susu Sapi</h3><p>Solusi pengembangan produk susu sapi bubuk untuk kebutuhan pasar Anda.</p></article>
+    <article class="card"><div class="card-icon">🐎</div><h3>Susu Kuda</h3><p>Diskusikan kebutuhan produk susu kuda bubuk dan konsep kemasannya.</p></article>
+    <article class="card"><div class="card-icon">🌿</div><h3>Minuman Herbal</h3><p>Pengembangan minuman bubuk berbasis bahan herbal sesuai konsep produk.</p></article>
+    <article class="card"><div class="card-icon">✨</div><h3>Minuman Bubuk</h3><p>Wujudkan ide minuman bubuk untuk lini produk dan identitas merek Anda.</p></article>
+  </div>
+</div></section>
+<section class="about" id="tentang"><div class="container about-grid">
+  <div><div class="kicker">Tentang perusahaan</div><h2>Mitra Bertumbuh untuk Brand Anda</h2><p class="muted">CV Super Prima hadir untuk menjadi rekan diskusi dan produksi bagi pelaku usaha yang ingin mengembangkan produk susu bubuk maupun minuman bubuk.</p><p class="muted">Setiap kebutuhan dapat dikonsultasikan terlebih dahulu agar konsep produk, kemasan, jumlah produksi, dan tahapan pengerjaan dapat dibicarakan dengan jelas.</p><a class="btn" href="#kontak">Hubungi Tim Kami</a></div>
+  <div class="about-panel"><div class="kicker" style="color:#b9e5ff">CV SUPER PRIMA</div><strong>Dari ide produk, menuju peluang brand Anda.</strong><p>Konsultasikan kebutuhan maklon Anda bersama tim kami.</p></div>
+</div></section>
+<section id="proses"><div class="container"><div class="section-head"><div class="kicker">Alur kerja</div><h2>Bagaimana Proses Maklon Dimulai?</h2><p>Gambaran umum tahapan awal kerja sama. Detail proses akan disesuaikan dengan kebutuhan dan kesepakatan.</p></div>
+  <div class="steps">
+    <div class="step"><div class="num">01 / DISKUSI</div><h3>Konsultasi kebutuhan</h3><p>Ceritakan ide, jenis produk, target pasar, dan kebutuhan Anda.</p></div>
+    <div class="step"><div class="num">02 / PERENCANAAN</div><h3>Konsep produk</h3><p>Diskusikan spesifikasi, kemasan, jumlah produksi, dan penawaran.</p></div>
+    <div class="step"><div class="num">03 / KESEPAKATAN</div><h3>Persetujuan kerja sama</h3><p>Rincian pekerjaan dan ketentuan disepakati sebelum proses berjalan.</p></div>
+    <div class="step"><div class="num">04 / PRODUKSI</div><h3>Proses pengerjaan</h3><p>Produksi dilakukan sesuai spesifikasi dan jadwal yang disepakati.</p></div>
+  </div>
+</div></section>
+<section class="cta" id="kontak"><div class="container"><div class="cta-inner"><div><h2>Punya Ide Produk? Mari Diskusikan.</h2><p>Hubungi CV Super Prima untuk memulai konsultasi maklon.</p></div><a class="btn" href="https://wa.me/6281930440992?text=Assalamu%27alaikum%2C%20saya%20ingin%20konsultasi%20maklon%20di%20CV%20Super%20Prima." target="_blank" rel="noopener">Chat WhatsApp ↗</a></div></div></section>
+</main>
+<footer><div class="container footer-row"><div><div class="footer-brand">CV SUPER PRIMA</div><div class="footer-note">Mitra maklon susu bubuk & minuman bubuk</div></div><div class="footer-note">© 2026 CV Super Prima. Informasi layanan dapat dikonsultasikan lebih lanjut.</div></div></footer>
+</body></html>
